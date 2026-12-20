@@ -16,3 +16,7 @@
 **Tools:** Zotero, Mendeley, Connected Papers, ResearchRabbit, Litmaps, Elicit. Tool coverage and features change; verify suitability and privacy before uploading manuscripts or data.
 
 **Resource:** S. Keshav, “How to Read a Paper” (2007).
+
+## Demonstrating competence
+
+A checked box should mean you can point to a task or artifact showing how you applied the skill—not only that you have read about it. Record the context, evidence, degree of independence, limitations, and a review date in the [research skill evidence log](../templates/skill-evidence-log.md). For this domain guide, use the same evidence log and identify the relevant ML task or experiment.
