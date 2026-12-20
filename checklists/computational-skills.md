@@ -13,3 +13,7 @@
 - [ ] Test edge cases and validate outputs against known or independently computed results.
 
 **Resources:** Software Carpentry; Data Carpentry; MIT *The Missing Semester of Your CS Education*.
+
+## Demonstrating competence
+
+A checked box should mean you can point to a task or artifact showing how you applied the skill—not only that you have read about it. Record the context, evidence, degree of independence, limitations, and a review date in the [research skill evidence log](../templates/skill-evidence-log.md). For this domain guide, use the same evidence log and identify the relevant ML task or experiment.
