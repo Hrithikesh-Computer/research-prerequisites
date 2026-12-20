@@ -58,6 +58,7 @@ The checklists are modular. Not every item applies to every project. Mark items 
 - [Project roadmap](ROADMAP.md)
 - [Contribution guidelines](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
+- [Repository governance](GOVERNANCE.md)
 
 ## Scope and limitations
 
