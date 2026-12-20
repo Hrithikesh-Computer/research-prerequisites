@@ -1,0 +1,30 @@
+name: Content proposal
+description: Suggest a checklist item, template, or domain guide
+title: "[Proposal]: "
+labels: ["content"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should be added, changed, or removed?
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Intended audience and context
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources or evidence
+    validations:
+      required: false
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Scope and limitations
+    validations:
+      required: false
