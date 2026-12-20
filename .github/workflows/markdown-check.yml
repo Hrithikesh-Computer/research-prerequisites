@@ -13,6 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Check required files
         run: |
           test -s README.md
@@ -28,5 +32,9 @@ jobs:
             while IFS= read -r -d '' file; do
               test -s "$file"
             done
+      - name: Compile validation script
+        run: python -m py_compile scripts/check_markdown_links.py
+      - name: Run validation script tests
+        run: python -m unittest discover -s tests -v
       - name: Validate local Markdown links
         run: python scripts/check_markdown_links.py
