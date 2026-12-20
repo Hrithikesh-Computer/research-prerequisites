@@ -1,13 +1,11 @@
-"""Unit tests for the local Markdown link checker."""
+"""Unit tests for scripts.check_markdown_links."""
 
 from __future__ import annotations
 
-import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.check_markdown_links import heading_anchors, validate_links
 
 
@@ -47,8 +45,10 @@ class MarkdownLinkCheckerTests(unittest.TestCase):
         self.assertEqual(validate_links(self.root), [])
 
     def test_duplicate_heading_anchors_get_suffixes(self) -> None:
-        anchors = heading_anchors("# Setup\n# Setup\n# Setup\n")
-        self.assertEqual(anchors, {"setup", "setup-1", "setup-2"})
+        self.assertEqual(
+            heading_anchors("# Setup\n# Setup\n# Setup\n"),
+            {"setup", "setup-1", "setup-2"},
+        )
 
 
 if __name__ == "__main__":
