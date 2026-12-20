@@ -1,4 +1,4 @@
-name: Markdown checks
+name: Documentation checks
 
 on:
   pull_request:
@@ -13,6 +13,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check required files
+        run: |
+          test -s README.md
+          test -s CONTRIBUTING.md
+          test -s CODE_OF_CONDUCT.md
+          test -s SECURITY.md
+          test -s LICENSE
       - name: Check Markdown files are non-empty
         shell: bash
         run: |
@@ -21,8 +28,5 @@ jobs:
             while IFS= read -r -d '' file; do
               test -s "$file"
             done
-      - name: Check required repository files
-        run: |
-          test -s README.md
-          test -s CONTRIBUTING.md
-          test -s LICENSE
+      - name: Validate local Markdown links
+        run: python scripts/check_markdown_links.py
