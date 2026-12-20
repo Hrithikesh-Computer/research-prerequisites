@@ -96,7 +96,9 @@ Related work:
 - [Agentic AI reliability research](https://github.com/Hrithikesh-Computer/production-agentic-ai) applies evidence discipline to authority, approval, recovery, and failure semantics.
 - [LLM API resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) applies contract-focused research to provider boundaries and offline adapter tests.
 - [Hard Problems, Pólya's Way](https://github.com/Hrithikesh-Computer/hard-problems-polya) applies structured problem-solving and correctness review to algorithm work.
+- [Median and order-statistic study](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) is a focused example of contract-first algorithm analysis, differential testing, and explicit input semantics.
+- [GitHub Research Visibility](https://github.com/Hrithikesh-Computer/github-research-visibility) is the evidence-curation and portfolio-indexing workflow. It links public source material and prepares human-reviewed summaries; it does not validate the research claims or replace the source repositories.
 
-These are independent repositories. The links describe methodological relationships, not a shared runtime or formal validation.
+These are independent repositories. The links describe methodological or workflow relationships, not a shared runtime, formal validation, or certification of project results.
 
 For the maintained cross-repository catalog and relationship contract, see the [ecosystem integration guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/ECOSYSTEM_INTEGRATION.md).
