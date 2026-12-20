@@ -57,6 +57,10 @@ The checklists are modular. Not every item applies to every project. Mark items 
 - [Contribution guidelines](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
 
+## Scope and limitations
+
+This repository is a practical learning aid, not a credential, universal competency standard, formal research protocol, or substitute for supervisor, ethics committee, statistician, data-protection, or domain-expert review. Reporting checklists support transparent reporting; they do not establish that a study design is valid. Always follow applicable institutional, funder, venue, legal, and discipline-specific requirements.
+
 ## A useful completion standard
 
 For each skill, capture:
