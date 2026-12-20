@@ -42,12 +42,12 @@ def extract_target(raw_target: str) -> str:
 def validate_links(root: Path) -> list[str]:
     root = root.resolve()
     files = sorted(
-        path for path in root.rglob("*.md")
+        path
+        for path in root.rglob("*.md")
         if ".git" not in path.parts and ".venv" not in path.parts
     )
     anchors_by_file = {
-        path.resolve(): heading_anchors(path.read_text(encoding="utf-8"))
-        for path in files
+        path.resolve(): heading_anchors(path.read_text(encoding="utf-8")) for path in files
     }
     errors: list[str] = []
 
