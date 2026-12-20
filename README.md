@@ -2,31 +2,80 @@
 
 A practical, domain-agnostic foundation for planning, conducting, evaluating, communicating, and preserving research.
 
-Use this repository as a self-assessment, a learning roadmap, or an onboarding guide. Requirements vary by discipline, institution, jurisdiction, funder, and study design.
+Use this repository as a self-assessment, a learning roadmap, or an onboarding guide. It is a starting point—not a universal accreditation standard. Requirements vary by discipline, institution, jurisdiction, funder, and study design.
 
-## How to use
+## How to use this repository
+
 1. Start with [research foundations](checklists/research-foundations.md).
-2. Mark a skill complete only when you can demonstrate it in practice.
-3. Use the templates in [templates](templates/).
-4. Add discipline-specific material under [domains](domains/).
-5. Record evidence, uncertainty, and review dates.
+2. Use [research design and methods](checklists/research-design.md) to match a question to an appropriate approach.
+3. Use [evidence appraisal](checklists/evidence-appraisal.md) to assess sources and calibrate claims.
+4. Mark a skill complete only when you can demonstrate it in a real task; reading a resource alone is not evidence of competence.
+5. Use the [templates](templates/) to make the practices concrete.
+6. Add discipline-specific material under [domains](domains/).
+7. Record evidence, uncertainty, and review dates in your own research log.
 
-## Contents
+The checklists are modular. Not every item applies to every project. Mark items **not applicable** with a brief reason rather than silently skipping them.
+
+## Research skill checklists
+
+### Foundations and methods
 - [Research foundations](checklists/research-foundations.md)
+- [Research design and methods](checklists/research-design.md)
 - [Mathematics and statistics](checklists/mathematics-statistics.md)
-- [Literature review](checklists/literature-review.md)
-- [Writing and communication](checklists/writing-communication.md)
-- [Computational skills](checklists/computational-skills.md)
-- [Version control](checklists/version-control.md)
-- [Reproducibility](checklists/reproducibility-open-research.md)
+- [Evidence appraisal and claim discipline](checklists/evidence-appraisal.md)
+- [Literature search and reading](checklists/literature-review.md)
+
+### Execution and communication
+- [Programming and computational skills](checklists/computational-skills.md)
+- [Version control and collaboration](checklists/version-control.md)
 - [Data management](checklists/data-management.md)
-- [Ethics and integrity](checklists/ethics-integrity.md)
+- [Reproducibility and open research](checklists/reproducibility-open-research.md)
+- [Academic writing and communication](checklists/writing-communication.md)
 - [Professional practice](checklists/professional-practice.md)
-- [Domain knowledge](checklists/domain-knowledge.md)
-- [Machine-learning guide](domains/machine-learning/README.md)
-- [Templates](templates/)
+
+### Responsibility and specialization
+- [Ethics and research integrity](checklists/ethics-integrity.md)
+- [AI-assisted research](checklists/ai-assisted-research.md)
+- [Domain-specific knowledge](checklists/domain-knowledge.md)
+
+## Domain guides
+
+- [Machine-learning research](domains/machine-learning/README.md)
+
+## Templates
+
+- [Research question brief](templates/research-question-brief.md)
+- [Research proposal](templates/research-proposal.md)
+- [Data management plan](templates/data-management-plan.md)
+- [Research log / lab notebook](templates/lab-notebook.md)
+- [Paper reading notes](templates/paper-reading-notes.md)
+
+## Reference and project governance
+
+- [Curated reference frameworks and resources](REFERENCES.md)
+- [Project roadmap](ROADMAP.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+
+## A useful completion standard
+
+For each skill, capture:
+
+- **Evidence:** a paper, analysis, protocol, reviewed pull request, reproducible run, or other artifact.
+- **Scope:** what you can do independently and what still needs supervision.
+- **Limitations:** contexts where the skill may not transfer.
+- **Next review:** when the skill should be revisited.
 
 ## Principles
-Prefer primary sources; separate observation from interpretation; report negative results; make claims proportional to evidence; protect privacy and provenance; treat checklists as prompts for judgement, not substitutes for it.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Written content is licensed under [CC BY 4.0](LICENSE).
+- Prefer primary sources and authoritative documentation.
+- Separate observation, interpretation, and speculation.
+- Report methods and negative results honestly.
+- Make claims proportional to evidence.
+- Preserve privacy, provenance, and reproducibility.
+- Prefer free and open resources where they are fit for purpose.
+- Treat checklists as prompts for judgement, not substitutes for it.
+
+## Contributing and license
+
+Contributions should be actionable, sourced, accessible, and useful beyond one institution or discipline. See [CONTRIBUTING.md](CONTRIBUTING.md). Written content is released under [CC BY 4.0](LICENSE).
