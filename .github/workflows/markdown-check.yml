@@ -32,8 +32,13 @@ jobs:
             while IFS= read -r -d '' file; do
               test -s "$file"
             done
+      - name: Check Python formatting and lint
+        run: |
+          python -m pip install --disable-pip-version-check ruff
+          ruff format --check scripts tests
+          ruff check scripts tests
       - name: Compile validation script
-        run: python -m py_compile scripts/check_markdown_links.py
+        run: python -m compileall -q scripts tests
       - name: Run validation script tests
         run: python -m unittest discover -s tests -v
       - name: Validate local Markdown links
