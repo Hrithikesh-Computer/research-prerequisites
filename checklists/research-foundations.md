@@ -15,3 +15,7 @@
 **Practice:** Write a one-page question brief using [the research proposal template](../templates/research-proposal.md).
 
 **Starting points:** *The Craft of Research* (Booth, Colomb, Williams); PLOS Computational Biology's *Ten Simple Rules* series.
+
+## Demonstrating competence
+
+A checked box should mean you can point to a task or artifact showing how you applied the skill—not only that you have read about it. Record the context, evidence, degree of independence, limitations, and a review date in the [research skill evidence log](../templates/skill-evidence-log.md). For this domain guide, use the same evidence log and identify the relevant ML task or experiment.
