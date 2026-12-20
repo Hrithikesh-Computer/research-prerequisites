@@ -25,3 +25,7 @@ AI tools may support research workflows, but they do not replace researcher acco
 - [ ] Never list an AI system as an author unless the venue explicitly defines a permitted attribution format; human authors remain accountable.
 
 **Rule of thumb:** AI output is a lead to verify, not evidence by itself.
+
+## Demonstrating competence
+
+A checked box should mean you can point to a task or artifact showing how you applied the skill—not only that you have read about it. Record the context, evidence, degree of independence, limitations, and a review date in the [research skill evidence log](../templates/skill-evidence-log.md).
