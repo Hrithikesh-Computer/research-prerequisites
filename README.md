@@ -87,3 +87,16 @@ For each skill, capture:
 ## Contributing and license
 
 Contributions should be actionable, sourced, accessible, and useful beyond one institution or discipline. See [CONTRIBUTING.md](CONTRIBUTING.md). Written content is released under [CC BY 4.0](LICENSE).
+
+## How this repository connects to the wider research portfolio
+
+This repository supplies the research-method foundation used across the engineering and algorithm studies in this portfolio. Its checklists for research design, evidence appraisal, computational practice, data management, reproducibility, and AI-assisted research are intended to improve how those projects frame questions and report evidence. It does not own their code or certify their results.
+
+Related work:
+- [Agentic AI reliability research](https://github.com/Hrithikesh-Computer/production-agentic-ai) applies evidence discipline to authority, approval, recovery, and failure semantics.
+- [LLM API resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) applies contract-focused research to provider boundaries and offline adapter tests.
+- [Hard Problems, Pólya's Way](https://github.com/Hrithikesh-Computer/hard-problems-polya) applies structured problem-solving and correctness review to algorithm work.
+
+These are independent repositories. The links describe methodological relationships, not a shared runtime or formal validation.
+
+For the maintained cross-repository catalog and relationship contract, see the [ecosystem integration guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/ECOSYSTEM_INTEGRATION.md).
