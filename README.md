@@ -1,5 +1,7 @@
 # Research Prerequisites
 
+[![Documentation checks](https://github.com/Hrithikesh-Computer/research-prerequisites/actions/workflows/markdown-check.yml/badge.svg)](https://github.com/Hrithikesh-Computer/research-prerequisites/actions/workflows/markdown-check.yml)
+
 A practical, domain-agnostic foundation for planning, conducting, evaluating, communicating, and preserving research.
 
 Use this repository as a self-assessment, a learning roadmap, or an onboarding guide. It is a starting point—not a universal accreditation standard. Requirements vary by discipline, institution, jurisdiction, funder, and study design.
