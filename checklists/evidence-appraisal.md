@@ -34,3 +34,7 @@ Use this checklist when reading papers, synthesizing a field, or deciding whethe
 - [ ] State effect magnitude and uncertainty, not only direction or significance.
 - [ ] Separate observed results, interpretation, implication, and speculation.
 - [ ] Identify what additional evidence would change the conclusion.
+
+## Demonstrating competence
+
+A checked box should mean you can point to a task or artifact showing how you applied the skill—not only that you have read about it. Record the context, evidence, degree of independence, limitations, and a review date in the [research skill evidence log](../templates/skill-evidence-log.md). For this domain guide, use the same evidence log and identify the relevant ML task or experiment.
