@@ -51,6 +51,7 @@ The checklists are modular. Not every item applies to every project. Mark items 
 - [Data management plan](templates/data-management-plan.md)
 - [Research log / lab notebook](templates/lab-notebook.md)
 - [Paper reading notes](templates/paper-reading-notes.md)
+- [Research skill evidence log](templates/skill-evidence-log.md)
 
 ## Reference and project governance
 
