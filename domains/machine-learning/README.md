@@ -48,3 +48,7 @@ This guide supplements—not replaces—the general checklists. ML research is e
 - NeurIPS, ICML, ICLR, ACL, EMNLP, and domain-specific reporting/checklist guidance.
 
 No single benchmark or leaderboard is a complete measure of model quality. Evaluate against the actual research question and intended context.
+
+## Demonstrating competence
+
+A checked box should mean you can point to a task or artifact showing how you applied the skill—not only that you have read about it. Record the context, evidence, degree of independence, limitations, and a review date in the [research skill evidence log](../../templates/skill-evidence-log.md).
