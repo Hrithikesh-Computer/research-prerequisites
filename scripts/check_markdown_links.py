@@ -8,14 +8,14 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-LINK_RE = re.compile(r"(?<!!)\\[[^\\]]*\\]\\(([^)]+)\\)")
-HEADING_RE = re.compile(r"^#{1,6}\\s+(.+?)\\s*#*\\s*$", re.MULTILINE)
+LINK_RE = re.compile(r"(?<!)\[[^\]]*\]\(([^)]+)\)")
+HEADING_RE = re.compile(r"^#{1,6}\s+(.+?)\s*#*\s*$", re.MULTILINE)
 
 
 def slugify(heading: str) -> str:
     heading = re.sub(r"[*_~]", "", heading).strip().lower()
-    heading = re.sub(r"[^\\w -]", "", heading)
-    return re.sub(r"\\s+", "-", heading.strip())
+    heading = re.sub(r"[^\w -]", "", heading)
+    return re.sub(r"\s+", "-", heading.strip())
 
 
 def main() -> int:
@@ -58,7 +58,7 @@ def main() -> int:
                     errors.append(f"{source.relative_to(ROOT)}: missing anchor: {target}")
 
     if errors:
-        print("\\n".join(errors))
+        print("\n".join(errors))
         return 1
     print(f"Validated local Markdown links across {len(files)} files.")
     return 0
