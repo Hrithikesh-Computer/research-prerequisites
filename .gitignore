@@ -1,0 +1,22 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Research data and local artifacts (review before committing)
+.env
+.env.*
+*.pem
+*.key
+*.sqlite
+*.db
+data/raw/
+data/private/
+outputs/
