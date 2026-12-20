@@ -13,3 +13,7 @@ Create a folder under `domains/` for each field or subfield. Document:
 - [ ] Common failure modes and replication concerns.
 
 Avoid presenting a list of prominent people or labs as an authoritative ranking. Explain selection criteria and keep resources current.
+
+## Demonstrating competence
+
+A checked box should mean you can point to a task or artifact showing how you applied the skill—not only that you have read about it. Record the context, evidence, degree of independence, limitations, and a review date in the [research skill evidence log](../templates/skill-evidence-log.md).
