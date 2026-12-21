@@ -4,7 +4,7 @@ title: "Research Prerequisites"
 abstract: "A practical, domain-agnostic guide to research design, evidence appraisal, reproducibility, data management, and research communication."
 authors:
   - family-names: "Nimje"
-    given-names: "Ritikesh Vijay"
+    given-names: "Ritikesh"
 version: "0.1.0"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/Hrithikesh-Computer/research-prerequisites"
