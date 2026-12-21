@@ -6,6 +6,8 @@ A practical, domain-agnostic foundation for planning, conducting, evaluating, co
 
 Use this repository as a self-assessment, a learning roadmap, or an onboarding guide. It is a starting point—not a universal accreditation standard. Requirements vary by discipline, institution, jurisdiction, funder, and study design.
 
+> **Portfolio role — research foundation:** evidence appraisal, reproducibility, research design, and claim discipline support research intelligence and engineering automation. This is a methodology guide, not an AI implementation.
+
 ## How to use this repository
 
 1. Start with [research foundations](checklists/research-foundations.md).
