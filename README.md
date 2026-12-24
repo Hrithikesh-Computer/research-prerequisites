@@ -104,3 +104,21 @@ Related work:
 These are independent repositories. The links describe methodological or workflow relationships, not a shared runtime, formal validation, or certification of project results.
 
 For the maintained cross-repository catalog and relationship contract, see the [ecosystem integration guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/ECOSYSTEM_INTEGRATION.md).
+
+## Citing this work
+
+If you adapt or refer to this research-methods guide, cite the work and follow its [CC BY 4.0 license](LICENSE). GitHub can render the citation metadata from [CITATION.cff](CITATION.cff).
+
+**BibTeX (repository version):**
+
+```bibtex
+@software{nimje_research_prerequisites,
+  author  = {Ritikesh Nimje},
+  title   = {Research Prerequisites},
+  url     = {https://github.com/Hrithikesh-Computer/research-prerequisites},
+  version = {0.1.0}
+}
+```
+
+No DOI is claimed for the moving repository branch. Cite a DOI-bearing archived release when one is available. This is a practical guide, not a universal accreditation standard.
+
