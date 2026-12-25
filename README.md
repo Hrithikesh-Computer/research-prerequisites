@@ -125,3 +125,8 @@ No DOI is claimed for the moving repository branch. Cite a DOI-bearing archived 
 ## Portfolio presentation
 
 Public-facing portfolio copy follows the [canonical brand system](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/docs/BRAND_SYSTEM.md). Repository-specific technical terminology, evidence boundaries, and operating instructions remain authoritative here.
+
+
+## Verified technical note
+
+See [EVIDENCE_APPRAISAL_FIELD_GUIDE.md](docs/EVIDENCE_APPRAISAL_FIELD_GUIDE.md) for the inspected contracts, failure semantics, proof anchors, and open measurements.
