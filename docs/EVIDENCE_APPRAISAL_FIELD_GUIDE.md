@@ -16,7 +16,7 @@ This repository is a domain-agnostic foundation for planning, conducting, evalua
 6. **Claim:** phrase conclusions no more strongly than the evidence supports.
 7. **Review:** record who checked the evidence, when, and what would falsify the interpretation.
 
-Use the repository's [evidence appraisal checklist](checklists/evidence-appraisal.md), [research design checklist](checklists/research-design.md), [reproducibility checklist](checklists/reproducibility-open-research.md), and [lab notebook template](templates/lab-notebook.md) as the operational artifacts.
+Use the repository's [evidence appraisal checklist](../checklists/evidence-appraisal.md), [research design checklist](../checklists/research-design.md), [reproducibility checklist](../checklists/reproducibility-open-research.md), and [lab notebook template](../templates/lab-notebook.md) as the operational artifacts.
 
 ## Status discipline
 
