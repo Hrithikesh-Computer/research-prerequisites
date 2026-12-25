@@ -122,3 +122,6 @@ If you adapt or refer to this research-methods guide, cite the work and follow i
 
 No DOI is claimed for the moving repository branch. Cite a DOI-bearing archived release when one is available. This is a practical guide, not a universal accreditation standard.
 
+## Portfolio presentation
+
+Public-facing portfolio copy follows the [canonical brand system](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/docs/BRAND_SYSTEM.md). Repository-specific technical terminology, evidence boundaries, and operating instructions remain authoritative here.
